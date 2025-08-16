@@ -39,19 +39,6 @@
 #include <stdlib.h> // malloc() free()
 #include <math.h>
 
-int OLED_0in49_test(void);
-int OLED_0in91_test(void);
-int OLED_0in95_rgb_test(void);
-int OLED_0in96_test(void);
-int OLED_0in96_rgb_test(void);
-int OLED_1in27_rgb_test(void);
-int OLED_1in3_test(void);
-int OLED_1in3_c_test(void);
-int OLED_1in32_test(void);
-int OLED_1in5_test(void);
-int OLED_1in5_b_test(void);
-int OLED_1in5_rgb_test(void);
 int OLED_1in51_test(void);
-int OLED_1in54_test(void);
-int OLED_2in42_test(void);
+
 #endif
