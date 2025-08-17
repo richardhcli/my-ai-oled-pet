@@ -7,6 +7,10 @@
 * |	This version:   V1.0
 * | Date        :   2022-07-14
 * | Info        :
+*----------------
+* | Modifications
+* | V1.0 2022-07-14
+* | Info        : Richard Li pet mods
 * -----------------------------------------------------------------------------
 #
 # Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -89,8 +93,8 @@ int OLED_1in51_test(void)
     
     // Drawing on the image
     printf("Drawing:page 3\r\n");
-    Paint_DrawString_CN(10, 0,"ƒ„∫√Abc", &Font12CN, WHITE, WHITE);
-    Paint_DrawString_CN(0, 20, "Œ¢—©µÁ◊”", &Font24CN, WHITE, WHITE);
+    Paint_DrawString_EN(10, 0,"Hello world", &Font16, WHITE, WHITE);
+    Paint_DrawString_CN(0, 20, "ÊùéÊ≥ìÊàê", &Font24CN, WHITE, WHITE);
     // Show image on page3
     OLED_1in51_Display(BlackImage);
     DEV_Delay_ms(2000);    
